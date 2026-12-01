@@ -1,0 +1,7 @@
+- name: My First Ansible Playbook
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Display message
+      debug:
+        msg: "Hello! My first Git and Ansible project."
